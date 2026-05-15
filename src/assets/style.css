@@ -1,0 +1,361 @@
+/* YTShow - Cinematic Dark Theme */
+
+/* ── Global ─────────────────────────────────────── */
+window, .main-window {
+  background-color: #080c10;
+  color: #e8eaf0;
+}
+
+* {
+  font-family: "DM Sans", "Cantarell", sans-serif;
+}
+
+/* ── Navigation / Header ─────────────────────────── */
+.top-bar {
+  background: linear-gradient(180deg, #0d1117 0%, transparent 100%);
+  padding: 12px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.app-title {
+  font-family: "Bebas Neue", "Anton", "Impact", sans-serif;
+  font-size: 28px;
+  letter-spacing: 4px;
+  color: #ffffff;
+  text-shadow: 0 0 30px rgba(255,80,80,0.5);
+}
+
+/* ── Show Cards ──────────────────────────────────── */
+.show-card {
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 8px;
+  background: #0d1117;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: all 200ms ease;
+}
+
+.show-card:hover {
+  border-color: rgba(255,255,255,0.25);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+.show-card-thumb {
+  min-height: 160px;
+}
+
+.show-card-overlay {
+  background: linear-gradient(0deg, rgba(8,12,16,0.95) 0%, rgba(8,12,16,0.3) 60%, transparent 100%);
+  padding: 16px;
+}
+
+.show-card-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+.show-card-channel {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 2px;
+}
+
+.show-card-count {
+  font-size: 11px;
+  color: #ff5050;
+  font-weight: 600;
+  margin-top: 6px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ── Episode Grid ────────────────────────────────── */
+.episode-card {
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 6px;
+  background: #0d1117;
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: all 180ms ease;
+  cursor: pointer;
+}
+
+.episode-card:hover {
+  border-color: rgba(255,120,50,0.5);
+  box-shadow: 0 4px 20px rgba(255,80,30,0.15);
+  transform: translateY(-2px);
+}
+
+.episode-thumb-box {
+  min-height: 120px;
+  position: relative;
+}
+
+.episode-duration-badge {
+  background: rgba(0,0,0,0.8);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin: 6px;
+}
+
+.episode-info-box {
+  padding: 10px 12px 12px;
+  background: linear-gradient(0deg, #0d1117 0%, rgba(13,17,23,0.9) 100%);
+}
+
+.episode-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e8eaf0;
+  line-height: 1.4;
+}
+
+.episode-watched-badge {
+  background: rgba(80,200,80,0.15);
+  color: #50c878;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(80,200,80,0.3);
+}
+
+.episode-progress-bar {
+  background: rgba(255,80,50,0.8);
+  border-radius: 2px;
+  min-height: 3px;
+}
+
+.episode-progress-track {
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  min-height: 3px;
+}
+
+/* ── Player ──────────────────────────────────────── */
+.player-container {
+  background: #000000;
+}
+
+.player-controls {
+  background: linear-gradient(0deg, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.7) 100%);
+  padding: 16px 24px;
+}
+
+.player-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+.player-channel {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+}
+
+.seek-bar trough {
+  background: rgba(255,255,255,0.15);
+  border-radius: 4px;
+  min-height: 6px;
+}
+
+.seek-bar highlight {
+  background: #ff5030;
+  border-radius: 4px;
+}
+
+.seek-bar slider {
+  background: #ffffff;
+  border-radius: 50%;
+  min-width: 16px;
+  min-height: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.volume-bar trough {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  min-height: 4px;
+}
+
+.volume-bar highlight {
+  background: rgba(255,255,255,0.6);
+  border-radius: 4px;
+}
+
+.control-btn {
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 8px;
+  transition: background 150ms ease;
+}
+
+.control-btn:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.play-btn {
+  background: #ff5030;
+  color: #ffffff;
+  border-radius: 50%;
+  min-width: 52px;
+  min-height: 52px;
+  border: none;
+  box-shadow: 0 4px 16px rgba(255,80,48,0.4);
+  transition: all 150ms ease;
+}
+
+.play-btn:hover {
+  background: #ff6844;
+  box-shadow: 0 6px 24px rgba(255,80,48,0.6);
+}
+
+/* ── Add Show Dialog ─────────────────────────────── */
+.add-dialog {
+  background: #0d1117;
+  border-radius: 16px;
+}
+
+.add-dialog-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.url-entry {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 8px;
+  color: #e8eaf0;
+  padding: 12px 16px;
+  font-size: 14px;
+  caret-color: #ff5030;
+}
+
+.url-entry:focus {
+  border-color: #ff5030;
+  box-shadow: 0 0 0 3px rgba(255,80,48,0.15);
+}
+
+/* ── Buttons ─────────────────────────────────────── */
+.btn-primary {
+  background: #ff5030;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 16px rgba(255,80,48,0.3);
+  transition: all 150ms ease;
+}
+
+.btn-primary:hover {
+  background: #ff6844;
+  box-shadow: 0 6px 24px rgba(255,80,48,0.5);
+}
+
+.btn-secondary {
+  background: rgba(255,255,255,0.07);
+  color: rgba(255,255,255,0.8);
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: all 150ms ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+.btn-danger {
+  background: rgba(255,60,60,0.1);
+  color: #ff5050;
+  border: 1px solid rgba(255,60,60,0.2);
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  transition: all 150ms ease;
+}
+
+.btn-danger:hover {
+  background: rgba(255,60,60,0.2);
+}
+
+/* ── Download Badge ──────────────────────────────── */
+.download-badge {
+  background: rgba(255,180,30,0.1);
+  color: #ffb41e;
+  border: 1px solid rgba(255,180,30,0.25);
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 2px 8px;
+  text-transform: uppercase;
+}
+
+/* ── Spinner / Loading ───────────────────────────── */
+.loading-label {
+  color: rgba(255,255,255,0.4);
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* ── Scrollbars ──────────────────────────────────── */
+scrollbar {
+  background: transparent;
+}
+
+scrollbar slider {
+  background: rgba(255,255,255,0.12);
+  border-radius: 4px;
+  min-width: 6px;
+  min-height: 6px;
+}
+
+scrollbar slider:hover {
+  background: rgba(255,255,255,0.22);
+}
+
+/* ── Back button ─────────────────────────────────── */
+.back-btn {
+  background: rgba(255,255,255,0.07);
+  color: rgba(255,255,255,0.8);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 150ms ease;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+/* ── Section header ──────────────────────────────── */
+.section-title {
+  font-family: "Bebas Neue", "Anton", "Impact", sans-serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+  color: #ffffff;
+}
+
+.section-subtitle {
+  font-size: 13px;
+  color: rgba(255,255,255,0.4);
+}

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=YTShow
+Comment=YouTube Playlist Manager & Player
+Exec=python3 /opt/ytshow/main.py
+Icon=video-television
+Terminal=false
+Type=Application
+Categories=AudioVideo;Video;Player;
+Keywords=youtube;video;playlist;stream;
+StartupWMClass=ytshow
